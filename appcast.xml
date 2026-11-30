@@ -3,12 +3,12 @@
     <channel>
         <title>TalkPilot</title>
         <item>
-            <title>3.27.0</title>
-            <pubDate>Sat, 28 Nov 2026 19:31:05 -0600</pubDate>
-            <sparkle:version>73</sparkle:version>
-            <sparkle:shortVersionString>3.27.0</sparkle:shortVersionString>
+            <title>3.28.0</title>
+            <pubDate>Mon, 30 Nov 2026 16:26:06 -0600</pubDate>
+            <sparkle:version>74</sparkle:version>
+            <sparkle:shortVersionString>3.28.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/danielsalexis-max/talkpilot-releases/releases/download/v3.27.0/TalkPilot_Universal_Installer.dmg" length="42304630" type="application/octet-stream" sparkle:edSignature="jOSKLR3gzLCb16WtAQOeH+yNECYqVt0IK2+yVTy0rZ1CBWeaSDn+ylxuAtmWtQfhUBtcOeSxwlUh7DTVqi9ACg=="/>
+            <enclosure url="https://github.com/danielsalexis-max/talkpilot-releases/releases/download/v3.28.0/TalkPilot_Universal_Installer.dmg" length="42357680" type="application/octet-stream" sparkle:edSignature="oN0PjeNenNuRWBZGnql3ySY7Xlm5Qsl6fzJoaWFuocPpaE5vsmMrufwcF/CKxFBb8Ae4fQrl5MgjuWEEu4qaCA=="/>
         </item>
         <item>
             <title>3.26.0</title>
@@ -25,22 +25,6 @@
             <sparkle:shortVersionString>3.25.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/danielsalexis-max/talkpilot-releases/releases/download/v3.25.2/TalkPilot_Universal_Installer.dmg" length="41970058" type="application/octet-stream" sparkle:edSignature="5MFutNu8tf4E5QPTRWg1ZbPeWzGmZk0F88jfJDs4qekaDzhKAvk1MRvN9J8KNbJvWp60E04pm70TWjHssQvTAw=="/>
-        </item>
-        <item>
-            <title>3.25.0</title>
-            <pubDate>Fri, 20 Nov 2026 19:12:37 -0600</pubDate>
-            <sparkle:version>69</sparkle:version>
-            <sparkle:shortVersionString>3.25.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/danielsalexis-max/talkpilot-releases/releases/download/v3.25.0/TalkPilot_Universal_Installer.dmg" length="41905962" type="application/octet-stream" sparkle:edSignature="tB2z6oKNBz4LwGKH5MSajfB5JTAS+8UOLpCQB7bNotD6+i5fGUTHXCs+xtnkSmVOmD9x3hiGwQRow9tqDMTMBQ=="/>
-        </item>
-        <item>
-            <title>3.24.0</title>
-            <pubDate>Thu, 12 Nov 2026 10:45:37 -0800</pubDate>
-            <sparkle:version>68</sparkle:version>
-            <sparkle:shortVersionString>3.24.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/danielsalexis-max/talkpilot-releases/releases/download/v3.24.0/TalkPilot_Universal_Installer.dmg" length="40966322" type="application/octet-stream" sparkle:edSignature="pl2NkAvVGvsoUo4jN9QdfeoeG9fkZTiMZTtzyTiJRWBfRylE6T9oKkIXEsytI+0CK9mJTOcDEII5HjXuXZGWBA=="/>
         </item>
         <item>
             <title>3.23.0</title>
